@@ -1,0 +1,21 @@
+## flare-engine save file ##
+name=Kelen-1-1
+permadeath=0
+option=male,head_short,images/portraits/male11.png
+class=Brute,Master
+xp=77036537
+build=47,1,4,47
+equipped_quantity=1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+equipped=2016,2047,2077,2060,2095,2025,2087,2024,2012,2013,2045,340,2051,2042,401,404,2049,2011,2009,2023
+active_equipment_set=1
+carried_quantity=7,91,93,115,15,1,201,181,193,10,9,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+carried=780,2,3,750,412,753,751,752,754,1105,779,1110,2050,401,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+spawn=maps/perdition_harbor.txt,6,15
+actionbar=162,163,246,252,299,21,15,300,3,33,1,31
+transformed=
+powers=7,1,42,116,295,296,297,22,23,24,12,27,28,29,30,31,17,18,19,20,21,305,37,38,39,40,41,306,307,238,308,309,298,2,299,32,300,3,13,33,14,15
+campaign=emp_oasis_shortcut,empyrean_backstory,emp_main_bloodvial,emp_ardwen_chest_room,emp_martigan_staff,emp_martigan_sword,emp_martigan_trade,emp_torture_traps_disabled,emp_perdition_trader1,emp_perdition_trader2,emp_perdition_trader3,emp_main_bloodinkwell,emp_fig_all_placed,emp_alchemy_finish,emp_il_vendor_room,emp_torture_chest1,emp_torture_chest2,emp_torture_finish,emp_stormrock_door,emp_seagate_chest1,emp_seagate_chest2,emp_goblincamp_shortcut,emp_torture_barriers,emp_seagate_defeated,emp_wizard1_switch1b,emp_wizard1_switch2b,emp_martigan_finish,emp_stormrock_finish,emp_stronghold2_bypass,emp_mez_defeated,emp_il_entrance,emp_il_f1_door1,emp_il_f2_door1,emp_il_f3_door1,emp_stronghold1_key,emp_stronghold2_key,emp_main_pit,emp_mez1_key,emp_mez2_key,emp_mog_init,emp_pit_init,emp_amir_bookcase,emp_amir_statue_a,emp_amir_statue_b,emp_wizard1_door,emp_wizard1_init,emp_wizard2_door,emp_wizard2_init,emp_nasu_buchi,emp_nasu_door1,emp_nasu_door2,emp_nasu_door3,emp_nasu_door4,emp_nasu_door5,emp_nazia_door,emp_krolan_finish,emp_ardwen_exit,emp_main_underworld,emp_fig_1,emp_fig_2,emp_fig_3,emp_fig_4,emp_il_warp_room_active,emp_il_warp_room_dest_0,emp_metzger_respawn,emp_metzger_switch1,emp_metzger_switch2,emp_metzger_switch3,emp_metzger_switch4,emp_main_gravebloom,emp_main_stronghold,emp_il_treasure_room,emp_martigan_bow,emp_torture_door,emp_torture_notes,emp_torture_traps,emp_journal_finish,emp_naziamines_finish,emp_il_treasure_room_door1,emp_il_treasure_room_door2,emp_il_treasure_room_chest1,emp_il_treasure_room_chest2,emp_il_treasure_room_chest3,emp_il_treasure_room_chest4,emp_il_treasure_room_chest5,emp_catacomb_boulder_1,emp_catacomb_boulder_2,emp_ardwen_defeated,emp_lezaith_defeated,emp_seagate_respawn,emp_seagate_torches,emp_nasu_teleporter,emp_fig_1_placed,emp_fig_2_placed,emp_fig_3_placed,emp_fig_4_placed,emp_lezaith_respawn,emp_main_info1,emp_main_info2,emp_main_info3,emp_main_knife,emp_main_quill,emp_amir_init,empyrean_ending,emp_stmaria1_key,emp_stmaria2_key,emp_waypoint_0,emp_waypoint_1,emp_waypoint_2,emp_waypoint_3,emp_waypoint_4,emp_waypoint_5,emp_waypoint_6,emp_waypoint_7,emp_waypoint_8,emp_waypoint_9,emp_nazia_switch1,emp_nazia_switch2,emp_mez_chest1,emp_mez_chest2,emp_ardwen_finish,emp_stronghold1_door,emp_stronghold1_init,emp_stronghold2_door,emp_stronghold2_init,emp_alchemy_init,emp_il_chasm_tele,emp_il_entrance_key,emp_main_finish,emp_il_f1_tele,emp_il_f2_tele,emp_il_f3_tele,emp_il_notes_1,emp_il_notes_2,emp_il_notes_3,emp_il_notes_4,emp_il_notes_5,emp_il_notes_6,emp_il_notes_7,emp_main_init,emp_mez1_door,emp_mez1_init,emp_mez2_door,emp_mez2_init,emp_amir_gem_a,emp_amir_gem_b,emp_mog_door1,emp_mog_note2,emp_mog_note3,emp_mog_note4,emp_mog_note5,emp_main_reward1,emp_main_reward2,emp_main_reward3,emp_abasi_2,emp_abasi_3,emp_arrival,emp_pit_chest,emp_ort_finish,emp_stmaria1_door,emp_stmaria1_init,emp_stmaria2_door,emp_stmaria2_init,emp_nasu_finish,emp_il_warp_room,emp_waypoint_10,emp_waypoint_11,emp_mez_respawn,emp_wizard1_key,emp_wizard2_key
+time_played=64651
+engine_version=1.15
+questlog_dismissed=1
+stash_tab=1
