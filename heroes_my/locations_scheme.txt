@@ -1,0 +1,117 @@
+-->>
+
+Прибуття
+|
+V
+Річкова стежка
+|
+V
+Притулок смерті  -> Perdition harbor cave	-> Iron Labyrinth 1-3 (2 - торговець)
+|
+V
+Книга мертвих
+|
+V
+Солоне поле		-> Шахти Смерті (бос)
+|
+V
+Стоунвуд {W}
+|
+V
+Табір Гоблінів (Абасі торговець)	-> Печера Гоблінів (бос)
+|
+V
+Болото Мерімед
+|
+V
+Кладовище Лочпорту {W}		-> Фамільний склеп (бос)
+|
+V
+Лочпорт
+	|
+	V
+Мавзолей Св. Марії (boss)
+	|
+	V
+Катакомби Св. Марії {W} (Йора чаклун торговець) (boss)
+	|
+	V
+Склеп Св. Марії (boss)
+	|
+	V
+Озеро Куума	(Бакат торговець)	-> Форт Аміра (бос)
+	|
+	V
+Blackmire Mines (Шахти Блекмайр) {W}
+	|
+	V
+Abandoned Mines (Покинуті шахти)	-> Grot Lagoon (Лагуна серед скал) (boss)
+	|
+	V
+The Breach (Розлом)		-> Stormrock Pass (Шлях до Штормової Скелі) {W}		-> Stormrock Ruins (Руїни Штормової Скелі) (boss)
+	|
+	V
+Antlion Nest (Гніздо Мурашиних Левів)
+	|
+	V
+Temple of Mez : Basement (Храм Мези : Підвал)
+	|
+	V
+Temple of Mez : Main Hall (Храм Мези : Головна зала) {H}
+	|
+	V
+Temple of Mez : Entrance (Храм Мези : Вхід)
+	|
+	V
+Nazia Highlands (Високогір'я Націа) (торговець)		-> Nazia Mines (Шахти Націа)
+	|
+	V
+Nazia Underground (Підземелля Націа) {H}
+	|
+	V
+Southern Ridge (Південий хребет)	-> Mog Caverns (Печери Мога) (boss) (торговець) (схованка)
+	|
+	V
+Black Oak Farm (Ферма Блек Оук)		-> Dilapidated Sewers (Зруйнована Каналізація)		-> Fort Nasu (Форт Насу) (boss)
+	|
+	V
+Black Oak City (Місто Блек Оук)
+	|
+	V
+Wizard's Tower : Entrance Hall (Вежа чарівника : Вестибюль) (boss)
+	|
+	V
+Wizard's Tower : Research Chambers (Вежа чарівника : Кімнати дослідів) {H} (boss)	-> Wizard's Tower : Laboratory (Вежа чарівника : Лабораторія) (boss)
+	|
+	V
+UnderWorld (Підземелля)		-> Torture Chambers (Кімнати катувань)
+	|
+	V
+UnderWorld Catacombs (Катакомби підземелля) {H}
+	|
+	V
+UnderWorld Mines (Шахти підземелля)		-> Oasis (Оазіс) (boss ?)
+	|
+	V
+UnderWorld Stronghold : Foyer (Цитадель підземелля : фойє) (boss)
+	|
+	V
+UnderWorld Stronghold : Barracks (Цитадель підземелля : Казарми) {H} (boss)	-> Halls of Infinity (Зали Бескінечності) (торговець)
+	|
+	V
+The Pit (Яма) (boss)
+
+====================== Гіперпростір
+Притулок смерті
+Стоунвуд
+Кладовище Лочпорту
+Катакомби Св. Марії
+Blackmire Mines (Шахти Блекмайр)
+Stormrock Pass (Шлях до Штормової Скелі)
+Temple of Mez : Main Hall (Храм Мези : Головна зала)
+Nazia Underground (Підземелля Націа)
+Wizard's Tower : Research Chambers (Вежа чарівника : Кімнати дослідів)
+UnderWorld Catacombs (Катакомби підземелля)
+UnderWorld Stronghold : Barracks (Цитадель підземелля : Казарми)
+
+--<<
