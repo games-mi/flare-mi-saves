@@ -1,8 +1,5 @@
 -->>
 
-Abandoned Mines (Покинуті шахти)	-> Grot Lagoon (Лагуна серед скал) (boss)
-	|
-	V
 The Breach (Розлом)		-> Stormrock Pass (Шлях до Штормової Скелі) {W}		-> Stormrock Ruins (Руїни Штормової Скелі) (boss)
 	|
 	V
