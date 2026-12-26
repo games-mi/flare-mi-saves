@@ -54,7 +54,7 @@ The Breach (Розлом)		-> Stormrock Pass (Шлях до Штормової �
 Antlion Nest (Гніздо Мурашиних Левів)
 	|
 	V
-Temple of Mez : Basement (Храм Мези : Підвал)
+Temple of Mez : Basement (Храм Мези : Підвал) (boss)
 	|
 	V
 Temple of Mez : Main Hall (Храм Мези : Головна зала) {H}
