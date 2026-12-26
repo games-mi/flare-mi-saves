@@ -1,8 +1,5 @@
 -->>
 
-Temple of Mez : Basement (Храм Мези : Підвал) (boss)
-	|
-	V
 Temple of Mez : Main Hall (Храм Мези : Головна зала) {H}
 	|
 	V
