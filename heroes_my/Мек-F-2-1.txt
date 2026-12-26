@@ -1,11 +1,5 @@
 -->>
 
-Temple of Mez : Main Hall (Храм Мези : Головна зала) {H}
-	|
-	V
-Temple of Mez : Entrance (Храм Мези : Вхід)
-	|
-	V
 Nazia Highlands (Високогір'я Націа) (торговець)		-> Nazia Mines (Шахти Націа)
 	|
 	V

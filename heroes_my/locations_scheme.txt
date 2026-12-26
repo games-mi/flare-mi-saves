@@ -57,10 +57,10 @@ Antlion Nest (Гніздо Мурашиних Левів)
 Temple of Mez : Basement (Храм Мези : Підвал) (boss)
 	|
 	V
-Temple of Mez : Main Hall (Храм Мези : Головна зала) {H}
+Temple of Mez : Main Hall (Храм Мези : Головна зала) (boss) {H} (7 lvl)
 	|
 	V
-Temple of Mez : Entrance (Храм Мези : Вхід)
+Temple of Mez : Entrance (Храм Мези : Вхід) (boss) (супе скриня) (7 lvl)
 	|
 	V
 Nazia Highlands (Високогір'я Націа) (торговець)		-> Nazia Mines (Шахти Націа)

@@ -224,6 +224,17 @@ abs_max=base:1,item_level:1
 bonus=item_find,base:8,item_level:5
 
 [item]
+id=2026,458
+level=8
+quality=mastite
+requires_stat=mental,base:-2,item_level:0.7,round:true,min:0
+requires_stat=defense,base:-2,item_level:0.8,round:true,min:0
+abs_min=base:-1,item_level:0.5,round:true,min:0
+abs_max=base:1,item_level:0.5,round:true,min:0
+bonus=fire_resist,base:8,item_level:1
+bonus=avoidance,base:10,item_level:1
+
+[item]
 id=2042,449
 level=18
 quality=mastite
