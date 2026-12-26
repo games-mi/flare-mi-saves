@@ -48,7 +48,7 @@ Blackmire Mines (Шахти Блекмайр) {W}
 Abandoned Mines (Покинуті шахти)	-> Grot Lagoon (Лагуна серед скал) (boss)
 	|
 	V
-The Breach (Розлом)		-> Stormrock Pass (Шлях до Штормової Скелі) {W}		-> Stormrock Ruins (Руїни Штормової Скелі) (boss)
+The Breach (Розлом)		-> Stormrock Pass (Шлях до Штормової Скелі) {W}		-> Stormrock Ruins (Руїни Штормової Скелі) (boss-U)
 	|
 	V
 Antlion Nest (Гніздо Мурашиних Левів)

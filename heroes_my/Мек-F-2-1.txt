@@ -1,8 +1,5 @@
 -->>
 
-The Breach (Розлом)		-> Stormrock Pass (Шлях до Штормової Скелі) {W}		-> Stormrock Ruins (Руїни Штормової Скелі) (boss)
-	|
-	V
 Antlion Nest (Гніздо Мурашиних Левів)
 	|
 	V
