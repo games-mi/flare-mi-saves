@@ -1,8 +1,5 @@
 -->>
 
-Antlion Nest (Гніздо Мурашиних Левів)
-	|
-	V
 Temple of Mez : Basement (Храм Мези : Підвал)
 	|
 	V
