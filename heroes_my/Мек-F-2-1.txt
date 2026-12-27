@@ -1,11 +1,5 @@
 -->>
 
-Nazia Highlands (Високогір'я Націа) (торговець)		-> Nazia Mines (Шахти Націа)
-	|
-	V
-Nazia Underground (Підземелля Націа) {H}
-	|
-	V
 Southern Ridge (Південий хребет)	-> Mog Caverns (Печери Мога) (boss) (торговець) (схованка)
 	|
 	V

@@ -63,10 +63,10 @@ Temple of Mez : Main Hall (Храм Мези : Головна зала) (boss) {
 Temple of Mez : Entrance (Храм Мези : Вхід) (boss) (супе скриня) (7 lvl)
 	|
 	V
-Nazia Highlands (Високогір'я Націа) (торговець)		-> Nazia Mines (Шахти Націа)
+Nazia Highlands (Високогір'я Націа) (торговець)	(9 lvl)	-> Nazia Mines (Шахти Націа) (boss) (9 lvl)
 	|
 	V
-Nazia Underground (Підземелля Націа) {H}
+Nazia Underground (Підземелля Націа) {H} (9 lvl)
 	|
 	V
 Southern Ridge (Південий хребет)	-> Mog Caverns (Печери Мога) (boss) (торговець) (схованка)
