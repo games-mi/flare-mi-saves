@@ -1,0 +1,51 @@
+-->> Blynn
+
+Temple of Mez: Basement
+	|
+	V
+Temple of Mez: Main Hall {H}
+	|
+	V
+Temple of Mez: Entrance (big boss)
+	|
+	V
+Nazia HighLands {trade}		-> Nazia Mines (boss)
+	|
+	V
+Nazia Underground (Підземелля Націа) {H}
+	|
+	V
+Southern Ridge (Південний хребет)	-> Mog Caverns (Печери Мога) (boss)
+	|
+	V
+Black Oak Farm (Ферма Блек Оук)		-> Dilapedated Sewers (Напівзруйнована каналізація) {H}		-> Fort Nasu (Форт Насу) (boss)
+	|
+	V
+Black Oak City (Місто Блек Оук)
+	|
+	V
+Wizard's tower : Entrans Hall (Вежа чарівника : Ветибюль) (boss)
+	|
+	V
+Wizard's tower : Research Chambers (Вежа чарівника : Кімнати дослідів) {H} (boss)		-> Wizard's Tower : Laboratory (boss)
+	|
+	V
+Underworld (Підземелля)		-> Torture Chambers (Кімната катувань)
+	|
+	V
+Underworld Catacombs (Катакомби підземелля) {H}
+	|
+	V
+Underworld Mines (Шахти Підземелля)		-> Oasis (Оазиз) (Торговець)
+	|
+	V
+Underworld Stronghold : Foyer (Цитадель Підземелля : Фойє) (boss)
+	|
+	V
+Underworld Stronghold : Barracks (Цитадель Підземелля : Казарми) {H} (boss)	-> Halls of Infinity (Зали Бескінечності)
+	|
+	V
+The Pit (Яма)
+ 
+--<<
+
