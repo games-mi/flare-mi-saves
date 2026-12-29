@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "170484f7d49347cd854c313dab968117",
+      "title": "Схема локацій",
+      "parent_id": null,
+      "file": "схема-локацій-febf312b.md",
+      "linked_kind": null,
+      "linked_key": null
+    },
+    {
+      "id": "d7da2d14963e4cbc9cfe3c4f93bd4e5b",
+      "title": "Герої",
+      "parent_id": null,
+      "file": "герої-2ff353cd.md",
+      "linked_kind": null,
+      "linked_key": null
+    },
+    {
+      "id": "e714fde58b2b4f2e8c6ec73a3cb9ddcc",
+      "title": "Мек-F-2-1",
+      "parent_id": "d7da2d14963e4cbc9cfe3c4f93bd4e5b",
+      "file": "мек-f-2-1-f3470b72.md",
+      "linked_kind": null,
+      "linked_key": null
+    },
+    {
+      "id": "da19980dc8a64bcd9421a0cf08c170b8",
+      "title": "Blynn",
+      "parent_id": "d7da2d14963e4cbc9cfe3c4f93bd4e5b",
+      "file": "blynn-78064604.md",
+      "linked_kind": null,
+      "linked_key": null
+    }
+  ]
+}
