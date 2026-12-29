@@ -6,7 +6,7 @@ V
 Річкова стежка
 |
 V
-Притулок смерті  -> Perdition harbor cave	-> Iron Labyrinth 1-3 (2 - торговець)
+Притулок смерті  -> Perdition harbor cave	-> Iron Labyrinth
 |
 V
 Книга мертвих
@@ -72,7 +72,7 @@ Nazia Underground (Підземелля Націа) {H} (9 lvl)
 Southern Ridge (Південий хребет)	-> Mog Caverns (Печери Мога) (boss) (торговець) (схованка)
 	|
 	V
-Black Oak Farm (Ферма Блек Оук)		-> Dilapidated Sewers (Зруйнована Каналізація)		-> Fort Nasu (Форт Насу) (boss)
+Black Oak Farm (Ферма Блек Оук) (10 lvl)		-> Dilapidated Sewers (Зруйнована Каналізація)		-> Fort Nasu (Форт Насу) (boss)
 	|
 	V
 Black Oak City (Місто Блек Оук)
