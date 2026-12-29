@@ -1,8 +1,5 @@
 -->>
 
-Southern Ridge (Південий хребет)	-> Mog Caverns (Печери Мога) (boss) (торговець) (схованка)
-	|
-	V
 Black Oak Farm (Ферма Блек Оук)		-> Dilapidated Sewers (Зруйнована Каналізація)		-> Fort Nasu (Форт Насу) (boss)
 	|
 	V
