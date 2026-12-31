@@ -40,6 +40,22 @@
       "file": "унікальні_пред-682d883a.md",
       "linked_kind": null,
       "linked_key": null
+    },
+    {
+      "id": "da23f8c6ca514aeba6f895b34f53000d",
+      "title": "Налаштування flare-mi-manager",
+      "parent_id": null,
+      "file": "налаштування-flare-mi-manager-3c592a76.md",
+      "linked_kind": null,
+      "linked_key": null
+    },
+    {
+      "id": "03ad809ed443432b95f23ec22da74a78",
+      "title": "locations_layout.json",
+      "parent_id": "da23f8c6ca514aeba6f895b34f53000d",
+      "file": "locations_layout-json-1e176089.md",
+      "linked_kind": null,
+      "linked_key": null
     }
   ]
 }
