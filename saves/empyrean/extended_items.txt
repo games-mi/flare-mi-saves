@@ -224,6 +224,15 @@ abs_max=base:1,item_level:1
 bonus=item_find,base:8,item_level:5
 
 [item]
+id=2026,481
+level=18
+quality=mastite
+requires_stat=defense,item_level:1.3,round:true,min:0
+abs_min=item_level:0.5,round:true
+abs_max=base:1,item_level:0.5,round:true
+bonus=item_find,base:7,item_level:5
+
+[item]
 id=2027,493
 level=18
 quality=mastite
