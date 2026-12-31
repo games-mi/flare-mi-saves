@@ -224,6 +224,15 @@ abs_max=base:1,item_level:1
 bonus=item_find,base:8,item_level:5
 
 [item]
+id=2027,493
+level=18
+quality=mastite
+requires_stat=mental,base:-3,item_level:2,min:0
+dmg_min=ment,base:7,item_level:3
+dmg_max=ment,base:11,item_level:3
+bonus=dmg_lightning_max,base:15,item_level:3
+
+[item]
 id=2042,449
 level=18
 quality=mastite
@@ -493,15 +502,6 @@ bonus=avoidance,base:5,item_level:1
 bonus=item_find,base:8,item_level:5
 
 [item]
-id=2079,485
-level=18
-quality=mastite
-requires_stat=defense,base:-2,item_level:1.3,round:true,min:0
-abs_min=base:1,item_level:0.5,round:true
-abs_max=base:2,item_level:0.5,round:true
-bonus=hp,base:20,item_level:19
-
-[item]
 id=2080,482
 level=18
 quality=mastite
@@ -509,16 +509,6 @@ requires_stat=defense,base:-3,item_level:1.1,round:true,min:0
 abs_min=base:1,item_level:0.5,round:true
 abs_max=base:3,item_level:0.5,round:true
 bonus=dark_resist,base:10,item_level:1
-
-[item]
-id=2081,485
-level=18
-quality=mastite
-requires_stat=defense,base:-3,item_level:1.1,round:true,min:0
-abs_min=base:1,item_level:0.5,round:true
-abs_max=base:2,item_level:0.5,round:true
-bonus=currency_find,base:5,item_level:1
-bonus=absorb_min,base:2,item_level:1
 
 [item]
 id=2082,493
@@ -538,23 +528,6 @@ abs_min=item_level:0.5,round:true
 abs_max=base:2,item_level:0.5,round:true
 bonus=hp_regen,base:25,item_level:2
 bonus=hp,base:6,item_level:4
-
-[item]
-id=2084,451
-level=18
-quality=mastite
-requires_level=item_level:1,min:0
-bonus=absorb_max,base:2,item_level:1
-bonus=hp,base:12,item_level:2
-
-[item]
-id=2085,451
-level=18
-quality=mastite
-requires_level=base:1,item_level:1,min:0
-bonus=accuracy,base:10,item_level:1
-bonus=absorb_min,base:1,item_level:1
-bonus=avoidance,base:6,item_level:1
 
 [item]
 id=2086,448
@@ -581,15 +554,6 @@ quality=mastite
 requires_level=base:-2,item_level:1,min:0
 bonus=hp_regen,base:25,item_level:5
 bonus=xp_gain,base:8
-
-[item]
-id=2089,485
-level=18
-quality=mastite
-requires_stat=defense,base:-2,item_level:1.1,round:true,min:0
-abs_min=item_level:0.5,round:true
-abs_max=base:2,item_level:0.5,round:true
-bonus=accuracy,base:5,item_level:1
 
 [item]
 id=2090,490
