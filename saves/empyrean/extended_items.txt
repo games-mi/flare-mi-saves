@@ -458,15 +458,6 @@ bonus=lightning_resist,base:8,item_level:1
 bonus=item_find,base:6,item_level:5
 
 [item]
-id=2073,492
-level=16
-quality=mastite
-requires_stat=offense,base:1,item_level:2,min:0
-dmg_min=ranged,base:5,item_level:3
-dmg_max=ranged,base:12,item_level:3
-bonus=dmg_fire_max,base:5,item_level:1
-
-[item]
 id=2074,451
 level=17
 quality=mastite
